@@ -1,0 +1,26 @@
+{
+  "console_logs": [
+    "[error] ERROR Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "[error] Failed to load resource: the server responded with a status of 404 ()",
+    "[error] Failed to load resource: the server responded with a status of 404 ()",
+    "[log] Tab menu state changed: {currentItem: overtime, items: Array(3)}",
+    "[log] Initializing component parameters...",
+    "[log] Component parameters initialized: {policyNameParam: Object, deviationHeaderParam: Object}",
+    "[log] Tab menu state changed: {currentItem: overtime, items: Array(3)}",
+    "[log] Initializing component parameters...",
+    "[log] Component parameters initialized: {policyNameParam: Object, deviationHeaderParam: Object}",
+    "[log] Tab menu state changed: {currentItem: grace_period, items: Array(3)}",
+    "[log] Tab menu state changed: {currentItem: overtime, items: Array(3)}",
+    "[log] Initializing component parameters...",
+    "[log] Component parameters initialized: {policyNameParam: Object, deviationHeaderParam: Object}",
+    "[log] Tab menu state changed: {currentItem: break, items: Array(3)}"
+  ],
+  "failed_requests": [
+    "HTTP 404: GET https://auth8.dev.zoolwork.com/Error?httpStatusCode=404",
+    "HTTP 404: GET https://auth8.dev.zoolwork.com/Error?httpStatusCode=404",
+    "FAILED: GET https://cdn.dev.zoolwork.com/Files/download-image?id= - net::ERR_BLOCKED_BY_ORB",
+    "FAILED: GET https://cdn.dev.zoolwork.com/Files/download-image?id= - net::ERR_BLOCKED_BY_ORB",
+    "FAILED: GET https://cdn.dev.zoolwork.com/Files/download-image?id= - net::ERR_BLOCKED_BY_ORB",
+    "FAILED: GET https://cdn.dev.zoolwork.com/Files/download-image?id= - net::ERR_BLOCKED_BY_ORB"
+  ]
+}

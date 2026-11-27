@@ -1,0 +1,78 @@
+ -> https://sahabpayroll.com
+Attendance 1 -> 
+Dashboard -> 
+Dashboard -> 
+Organization -> 
+Organization -> 
+Entities -> 
+Entities -> 
+My Company -> 
+My Company -> 
+Reports -> 
+Reports -> 
+Analytics -> 
+Analytics -> 
+Employees -> 
+Employees -> 
+All Employees -> 
+All Employees -> 
+Employee Exit -> 
+Employee Exit -> 
+All Requests -> 
+All Requests -> 
+Attendance & Shifts -> 
+Attendance & Shifts -> 
+AttendanceLog -> 
+AttendanceLog -> 
+Payroll Attendance Data -> 
+Payroll Attendance Data -> 
+Shifts & Rotation -> 
+Shifts & Rotation -> 
+Scheduler -> 
+Scheduler -> 
+Configuration -> 
+Configuration -> 
+Leave -> 
+Leave -> 
+Overview -> 
+Overview -> 
+Encashment Application -> 
+Encashment Application -> 
+Leave Resumption -> 
+Leave Resumption -> 
+Leave Configuration -> 
+Leave Configuration -> 
+Leave Application -> 
+Leave Application -> 
+Leave Balance -> 
+Leave Balance -> 
+Compensation & Benefit -> 
+Compensation & Benefit -> 
+Pay Run -> 
+Pay Run -> 
+Management -> 
+Management -> 
+Configuration -> 
+Configuration -> 
+Employee Salaries -> 
+Employee Salaries -> 
+Global -> 
+Global -> 
+Settings -> 
+Settings -> 
+AI settings -> 
+AI settings -> 
+Dashboard -> 
+Welcome , TenantAdmin. Here’s a quick overview of your day -> 
+Employee -> 
+Current Employee Head Count -> 
+Employee Trends -> 
+Dec 2025 - Nov 2026 -> 
+Payrun -> 
+Payrun Status -> 
+November -> 
+Payroll -> 
+Payroll Cost Breakup Trends (SAR) -> 
+Dec 2025 - Nov 2026 -> 
+Payroll Cost Trends (SAR) -> 
+Dec 2025 - Nov 2026 -> 

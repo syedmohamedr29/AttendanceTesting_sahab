@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "SPAN",
+    "class": "p-button-label ng-star-inserted",
+    "text": "Cancel",
+    "type": null,
+    "name": null,
+    "formControlName": null
+  },
+  {
+    "tag": "SPAN",
+    "class": "p-button-label ng-star-inserted",
+    "text": "Create",
+    "type": null,
+    "name": null,
+    "formControlName": null
+  }
+]

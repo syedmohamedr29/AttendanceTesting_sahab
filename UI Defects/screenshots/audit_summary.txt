@@ -1,0 +1,19 @@
+=== CONSOLE LOGS ===
+[ERROR] ERROR Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[ERROR] Failed to load resource: the server responded with a status of 404 ()
+[ERROR] Failed to load resource: the server responded with a status of 404 ()
+[ERROR] ERROR TypeError: Cannot read properties of null (reading 'style')
+    at https://sp.dev.zoolwork.com/main.fa0ed839469773bf.js:1:2464463
+    at HTMLSpanElement.<anonymous> (https://sp.dev.zoolwork.com/main.fa0ed839469773bf.js:1:1125648)
+    at _.invokeTask (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:20309)
+    at Object.onInvokeTask (https://sp.dev.zoolwork.com/main.fa0ed839469773bf.js:1:998356)
+    at _.invokeTask (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:20230)
+    at j.runTask (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:15584)
+    at y.invokeTask [as invoke] (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:21364)
+    at B (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:5309)
+    at W (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:5607)
+    at HTMLSpanElement.J (https://sp.dev.zoolwork.com/polyfills.174bfc79df3b0b45.js:1:5874)
+
+=== NETWORK ERRORS ===
+[404] GET https://auth8.dev.zoolwork.com/Error?httpStatusCode=404
+[404] GET https://auth8.dev.zoolwork.com/Error?httpStatusCode=404

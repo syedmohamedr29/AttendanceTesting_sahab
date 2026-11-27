@@ -1,0 +1,200 @@
+[
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%3B%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=QOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc&code_challenge_method=S256&nonce=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5&culture=en&ui-culture=en&returnUrl=%2F",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%3B%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=QOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc&code_challenge_method=S256&nonce=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5&culture=en&ui-culture=en&returnUrl=%2F"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F"
+  },
+  {
+    "type": "REQ",
+    "method": "POST",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": "LoginInput.UserNameOrEmailAddress=syed.mohamed%40comm-it.in&LoginInput.Password=Admin%40123&Action=Login&__RequestVerificationToken=CfDJ8OX1rdfqr0tOoP1JvObwBbaiQjouNB6o5OQOR200uqGBnTHbmDzmhy4lqyLlhiy70OI1t2pFh1zFZ1HUJCw61LSb7-1dnz_cgKgiNChwHY2PaNMMPNi4r1eskJAyN0fXMxm16EpOgR9OlkoghykZMMQ&LoginInput.RememberMe=false"
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DQOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc%26code_challenge_method%3DS256%26nonce%3DLVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=QOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc&code_challenge_method=S256&nonce=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5&culture=en&ui-culture=en&returnUrl=%2F",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5;%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=QOCwmEZNlwbxXms-pc3WpFO51ZZ7IVpEfr35YWR5Mgc&code_challenge_method=S256&nonce=LVZGUXR3aTNPU2E3clNZTHYuZmRqSHIuQmFJbl9qUnhZRlpCWER5YXdBSHV5&culture=en&ui-culture=en&returnUrl=%2F"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://sp.dev.zoolwork.com/assets/i18n/en/companysvc_v2.json",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://sp.dev.zoolwork.com/assets/i18n/en/companysvc_v2.json"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/companies/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaylist?calendarType=1",
+    "body": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaytypes",
+    "body": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/companies/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaylist?calendarType=1"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaytypes"
+  }
+]

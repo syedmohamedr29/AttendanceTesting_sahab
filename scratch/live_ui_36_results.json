@@ -1,0 +1,362 @@
+[
+  {
+    "tc_id": "TC_01",
+    "category": "Positive",
+    "input": "0.00",
+    "expected": "0h 0m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_02",
+    "category": "Positive",
+    "input": "0.01",
+    "expected": "0h 1m",
+    "actual_input": "0.02",
+    "actual_duration": "0h 01m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_03",
+    "category": "Positive",
+    "input": "0.25",
+    "expected": "0h 15m",
+    "actual_input": "0.25",
+    "actual_duration": "0h 15m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_04",
+    "category": "Positive",
+    "input": "0.50",
+    "expected": "0h 30m",
+    "actual_input": "0.5",
+    "actual_duration": "0h 30m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_05",
+    "category": "Positive",
+    "input": "0.75",
+    "expected": "0h 45m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "TC_06",
+    "category": "Positive",
+    "input": "1.00",
+    "expected": "1h 0m",
+    "actual_input": "1",
+    "actual_duration": "1h 00m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_07",
+    "category": "Positive",
+    "input": "1.25",
+    "expected": "1h 15m",
+    "actual_input": "1.25",
+    "actual_duration": "1h 15m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_08",
+    "category": "Positive",
+    "input": "1.50",
+    "expected": "1h 30m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "TC_09",
+    "category": "Positive",
+    "input": "1.99",
+    "expected": "1h 59m",
+    "actual_input": "1.98",
+    "actual_duration": "1h 59m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_10",
+    "category": "Positive",
+    "input": "10.50",
+    "expected": "10h 30m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "TC_11",
+    "category": "Positive",
+    "input": "12.75",
+    "expected": "12h 45m",
+    "actual_input": "12.75",
+    "actual_duration": "12h 45m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_12",
+    "category": "Positive",
+    "input": "23.50",
+    "expected": "23h 30m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "TC_13",
+    "category": "Positive",
+    "input": "23.99",
+    "expected": "23h 59m",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "TC_14",
+    "category": "Positive",
+    "input": "24.00",
+    "expected": "24h 0m",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_01",
+    "category": "BVA",
+    "input": "1.00",
+    "expected": "1h 0m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_02",
+    "category": "BVA",
+    "input": "1.01",
+    "expected": "1h 1m",
+    "actual_input": "",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_03",
+    "category": "BVA",
+    "input": "1.008",
+    "expected": "1h 0m",
+    "actual_input": "1",
+    "actual_duration": "1h 00m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "BVA_04",
+    "category": "BVA",
+    "input": "1.016",
+    "expected": "1h 1m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_05",
+    "category": "BVA",
+    "input": "1.49",
+    "expected": "1h 29m",
+    "actual_input": "1.48",
+    "actual_duration": "1h 29m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "BVA_06",
+    "category": "BVA",
+    "input": "1.50",
+    "expected": "1h 30m",
+    "actual_input": "1.5",
+    "actual_duration": "1h 30m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "BVA_07",
+    "category": "BVA",
+    "input": "1.99",
+    "expected": "1h 59m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_08",
+    "category": "BVA",
+    "input": "1.999",
+    "expected": "2h 0m",
+    "actual_input": "2",
+    "actual_duration": "1h 60m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_09",
+    "category": "BVA",
+    "input": "23.98",
+    "expected": "23h 59m",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_10",
+    "category": "BVA",
+    "input": "23.99",
+    "expected": "23h 59m",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "PASS"
+  },
+  {
+    "tc_id": "BVA_11",
+    "category": "BVA",
+    "input": "23.999",
+    "expected": "24h 0m",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "BVA_12",
+    "category": "BVA",
+    "input": "24.00",
+    "expected": "24h 0m",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "FAIL / CALCULATION MISMATCH"
+  },
+  {
+    "tc_id": "NEG_01",
+    "category": "Negative",
+    "input": "-1.00",
+    "expected": "Reject negative value",
+    "actual_input": "-1",
+    "actual_duration": "-1h 00m",
+    "footer": "Total Duration:",
+    "status": "FAIL (Negative Accepted)"
+  },
+  {
+    "tc_id": "NEG_02",
+    "category": "Negative",
+    "input": "-0.99",
+    "expected": "Reject negative value",
+    "actual_input": "-0.98",
+    "actual_duration": "-1h 01m",
+    "footer": "Total Duration:",
+    "status": "FAIL (Negative Accepted)"
+  },
+  {
+    "tc_id": "NEG_03",
+    "category": "Negative",
+    "input": "ABC",
+    "expected": "Reject non-numeric input",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_04",
+    "category": "Negative",
+    "input": "EMPTY",
+    "expected": "Required field validation / placeholder",
+    "actual_input": "",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_05",
+    "category": "Negative",
+    "input": "@#$%",
+    "expected": "Reject special characters",
+    "actual_input": "",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_06",
+    "category": "Negative",
+    "input": "23..99",
+    "expected": "Reject invalid decimal format",
+    "actual_input": "",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_07",
+    "category": "Negative",
+    "input": "999999",
+    "expected": "Validate maximum allowed hours",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_08",
+    "category": "Negative",
+    "input": "NULL",
+    "expected": "Handle according to field requirement",
+    "actual_input": "0",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "COERCED TO 0 (Bug UI-DEFECT-32)"
+  },
+  {
+    "tc_id": "NEG_09",
+    "category": "Negative",
+    "input": "23.999999999",
+    "expected": "Validate precision and rounding",
+    "actual_input": "",
+    "actual_duration": "0h 00m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  },
+  {
+    "tc_id": "NEG_10",
+    "category": "Negative",
+    "input": "24.01",
+    "expected": "Validate maximum allowed hours",
+    "actual_input": "23.98",
+    "actual_duration": "23h 59m",
+    "footer": "Total Duration:",
+    "status": "EVALUATE"
+  }
+]

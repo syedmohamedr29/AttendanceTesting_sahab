@@ -1,0 +1,218 @@
+[
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%3B%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=rU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c&code_challenge_method=S256&nonce=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz&culture=en&ui-culture=en&returnUrl=%2F",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%3B%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=rU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c&code_challenge_method=S256&nonce=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz&culture=en&ui-culture=en&returnUrl=%2F",
+    "body": ""
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": "\n\n<!DOCTYPE html>\n\n<html lang=\"en\" dir=\"\">\n<head>\n    \n\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\">\n\n    <title>Sahab Payroll | Auth</title>\n\n    <link rel=\"stylesheet\" href=\"/__bundles/Basic.Global.EFCB1A4B4D32E0A6CAECF10D083EAC2B.css?_v=639306394668707914\" />\n\n\n\n\n    \n    \n\n\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon.ico\" />\n\n\n    \n\n    \n</head"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": "\n\n<!DOCTYPE html>\n\n<html lang=\"en\" dir=\"\">\n<head>\n    \n\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\">\n\n    <title>Sahab Payroll | Auth</title>\n\n    <link rel=\"stylesheet\" href=\"/__bundles/Basic.Global.EFCB1A4B4D32E0A6CAECF10D083EAC2B.css?_v=639306394668707914\" />\n\n\n\n\n    \n    \n\n\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon.ico\" />\n\n\n    \n\n    \n</head"
+  },
+  {
+    "type": "REQ",
+    "method": "POST",
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "post_data": "LoginInput.UserNameOrEmailAddress=syed.mohamed%40comm-it.in&LoginInput.Password=Admin%40123&Action=Login&__RequestVerificationToken=CfDJ8JTxcMH43iFAs_ELqrKkFFiY_jfX-dasz3kUo27QDPick7LOVBBP4I9lopq4pD4YWG4su9LSIMMFM4BHYHGJreLr0_JJZml1aOhUYS5UfbOqg6zew1UJ2mvHTTL_IQ1dQtl6i0sqUim7M0-6P8q5lyI&LoginInput.RememberMe=false"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=rU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c&code_challenge_method=S256&nonce=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz&culture=en&ui-culture=en&returnUrl=%2F",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3DWeb%26state%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%25252F%26redirect_uri%3Dhttps%253A%252F%252Fsp.dev.zoolwork.com%26scope%3Doffline_access%2520openid%2520profile%2520email%2520phone%2520AccountService%2520IdentityService%2520AdministrationService%2520CompanySvc%2520SaasService%2520EmployeeSvc%2520CompBenefitsSvc%2520LeaveSvc%2520TaskMgmtSvc%26code_challenge%3DrU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c%26code_challenge_method%3DS256%26nonce%3DRVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz%26culture%3Den%26ui-culture%3Den%26returnUrl%3D%252F",
+    "body": ""
+  },
+  {
+    "type": "RESP",
+    "status": 302,
+    "url": "https://auth8.dev.zoolwork.com/connect/authorize?response_type=code&client_id=Web&state=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz;%252F&redirect_uri=https%3A%2F%2Fsp.dev.zoolwork.com&scope=offline_access%20openid%20profile%20email%20phone%20AccountService%20IdentityService%20AdministrationService%20CompanySvc%20SaasService%20EmployeeSvc%20CompBenefitsSvc%20LeaveSvc%20TaskMgmtSvc&code_challenge=rU6aVZuAy2UZ_a0_0P4SG6kbcrNHd6gp5tyrgZ-A77c&code_challenge_method=S256&nonce=RVN2R1VoSHA0dkVZVGdlaUJxdktCLnAwNH5nUnVPVjA1TER2WDYwN3dDc2Vz&culture=en&ui-culture=en&returnUrl=%2F",
+    "body": ""
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "body": "[{\"tenantId\":\"3a24741e-2667-1223-f12e-62a69fab3838\",\"tenantName\":\"Attendance\",\"sponsorId\":\"7001000001\",\"companyCR\":\"1010100001\",\"basicDetails\":{\"serialNo\":0,\"sectionName\":null,\"logo\":\"\",\"companyName\":{\"en\":{\"name\":\"Attendance 1\"}},\"parentCompany\":{\"id\":\"00000000-0000-0000-0000-000000000000\",\"names\":null},\"companyIndustry\":1,\"companyTaxID\":\"300010000100003\",\"companyID\":\"\",\"shortCode\":\"ATT1\",\"webSiteUrl\":\"https://attendance1.sa\"},\"companyTelemetrics\":{\"subsidiaries\":0,\"employees\":0,\"departments\":0"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "body": "[{\"date\":\"Dec 2024\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Jan 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Feb 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Mar 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNat"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "body": "[{\"date\":\"Oct 2026\",\"notStartedCount\":0,\"inProgressCount\":0,\"completedCount\":0},{\"date\":\"Nov 2026\",\"notStartedCount\":0,\"inProgressCount\":0,\"completedCount\":0}]"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a247432-4b3d-8e05-33e6-92d06b644638&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "body": "[{\"date\":\"Dec 2024\",\"nationalMaleNetPay\":0,\"nationalMaleContribution\":0,\"nationalMaleDeduction\":0,\"nationalMalePayrollCost\":0,\"nationalFemaleNetPay\":0,\"nationalFemaleContribution\":0,\"nationalFemaleDeduction\":0,\"nationalFemalePayrollCost\":0,\"nonNationalMaleNetPay\":0,\"nonNationalMaleContribution\":0,\"nonNationalMaleDeduction\":0,\"nonNationalMalePayrollCost\":0,\"nonNationalFemaleNetPay\":0,\"nonNationalFemaleContribution\":0,\"nonNationalFemaleDeduction\":0,\"nonNationalFemalePayrollCost\":0},{\"date\":\"Jan 20"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies/companyList",
+    "body": "[{\"tenantId\":\"3a24741e-2667-1223-f12e-62a69fab3838\",\"tenantName\":\"Attendance\",\"sponsorId\":\"7001000001\",\"companyCR\":\"1010100001\",\"basicDetails\":{\"serialNo\":0,\"sectionName\":null,\"logo\":\"\",\"companyName\":{\"en\":{\"name\":\"Attendance 1\"}},\"parentCompany\":{\"id\":\"00000000-0000-0000-0000-000000000000\",\"names\":null},\"companyIndustry\":1,\"companyTaxID\":\"300010000100003\",\"companyID\":\"\",\"shortCode\":\"ATT1\",\"webSiteUrl\":\"https://attendance1.sa\"},\"companyTelemetrics\":{\"subsidiaries\":0,\"employees\":0,\"departments\":0"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/Employees/dashboard/demographicBreakup?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&startDate=2024-12-01T00:00:00.000Z&endDate=2026-11-30T00:00:00.000Z&country=152",
+    "body": "[{\"date\":\"Dec 2024\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Jan 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Feb 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNationalFemales\":0,\"noOfNonNationalMales\":0,\"totalNoOfEmployees\":0},{\"date\":\"Mar 2025\",\"noOfNationalFemales\":0,\"noOfNationalMales\":0,\"noOfNonNat"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrunStatusAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2026-10-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z",
+    "body": "[{\"date\":\"Oct 2026\",\"notStartedCount\":0,\"inProgressCount\":0,\"completedCount\":0},{\"date\":\"Nov 2026\",\"notStartedCount\":0,\"inProgressCount\":0,\"completedCount\":0}]"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/CompBenefits/dashboard/PayrollCostAsync?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc&payrollCycleStart=2024-12-01T00:00:00.000Z&payrollCycleEnd=2026-11-30T00:00:00.000Z&country=152",
+    "body": "[{\"date\":\"Dec 2024\",\"nationalMaleNetPay\":0,\"nationalMaleContribution\":0,\"nationalMaleDeduction\":0,\"nationalMalePayrollCost\":0,\"nationalFemaleNetPay\":0,\"nationalFemaleContribution\":0,\"nationalFemaleDeduction\":0,\"nationalFemalePayrollCost\":0,\"nonNationalMaleNetPay\":0,\"nonNationalMaleContribution\":0,\"nonNationalMaleDeduction\":0,\"nonNationalMalePayrollCost\":0,\"nonNationalFemaleNetPay\":0,\"nonNationalFemaleContribution\":0,\"nonNationalFemaleDeduction\":0,\"nonNationalFemalePayrollCost\":0},{\"date\":\"Jan 20"
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://sp.dev.zoolwork.com/assets/i18n/en/companysvc_v2.json",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://sp.dev.zoolwork.com/assets/i18n/en/companysvc_v2.json",
+    "body": "{\n  \"Culture\": \"en\",\n  \"Texts\": {\n    \"ServiceName\": \"Company Service\",\n    \"WouldYouLikeToDeleteCompany\": \"Would you like to delete company {{0}} ?\",\n    \"WouldYouLikeToDeleteDepartmentFrom\": \"Would you like to delete department {{0}} from company {{1}}?\",\n    \"Submit\": \"Submit\",\n    \"Cancel\": \"Cancel\",\n    \"Add\": \"Add\",\n    \"SaveChanges\": \"Save Changes\",\n    \"FieldRequirementNotice\": \"This field is required\",\n    \"FieldFormatError\": \"This field's format is wrong\",\n    \"FieldValidationError\": \""
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "body": "{\"tenantId\":\"3a24741e-2667-1223-f12e-62a69fab3838\",\"tenantName\":\"Attendance\",\"sponsorId\":\"7001000012\",\"companyCR\":\"1010100012\",\"basicDetails\":{\"serialNo\":0,\"sectionName\":null,\"logo\":\"\",\"companyName\":{\"en\":{\"name\":\"Attendance 12\"},\"ar\":{\"name\":\"\u0627\u0644\u062d\u0636\u0648\u0631 12\"}},\"parentCompany\":{\"id\":\"00000000-0000-0000-0000-000000000000\",\"names\":null},\"companyIndustry\":1,\"companyTaxID\":\"300010000120003\",\"companyID\":\"\",\"shortCode\":\"ATT12\",\"webSiteUrl\":\"https://attendance12.sa\"},\"companyTelemetrics\":{\"subsidiaries\":0,\""
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/companies/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaylist?calendarType=1",
+    "post_data": null
+  },
+  {
+    "type": "REQ",
+    "method": "GET",
+    "url": "https://gw8.dev.zoolwork.com/api/company/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaytypes",
+    "post_data": null
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/companies?companyId=3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc",
+    "body": "{\"tenantId\":\"3a24741e-2667-1223-f12e-62a69fab3838\",\"tenantName\":\"Attendance\",\"sponsorId\":\"7001000012\",\"companyCR\":\"1010100012\",\"basicDetails\":{\"serialNo\":0,\"sectionName\":null,\"logo\":\"\",\"companyName\":{\"en\":{\"name\":\"Attendance 12\"},\"ar\":{\"name\":\"\u0627\u0644\u062d\u0636\u0648\u0631 12\"}},\"parentCompany\":{\"id\":\"00000000-0000-0000-0000-000000000000\",\"names\":null},\"companyIndustry\":1,\"companyTaxID\":\"300010000120003\",\"companyID\":\"\",\"shortCode\":\"ATT12\",\"webSiteUrl\":\"https://attendance12.sa\"},\"companyTelemetrics\":{\"subsidiaries\":0,\""
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/companies/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaylist?calendarType=1",
+    "body": "{\"holidayCalendars\":[]}"
+  },
+  {
+    "type": "RESP",
+    "status": 200,
+    "url": "https://gw8.dev.zoolwork.com/api/company/3a24e5e5-e1b4-35ae-2fed-fad9fbf37ebc/holidaytypes",
+    "body": "[{\"shortCode\":\"PUBHL\",\"name\":{\"en\":{\"name\":\"Public Holiday\"},\"ar\":{\"name\":\"\u0639\u0637\u0644\u0629 \u0639\u0627\u0645\u0629\"}},\"isActive\":true,\"isLocked\":true,\"id\":\"3a24e5e5-e1c2-c61a-225f-fe459cd7ba25\"},{\"shortCode\":\"RELHL\",\"name\":{\"en\":{\"name\":\"Religious Holiday\"},\"ar\":{\"name\":\"\u0639\u0637\u0644\u0629 \u062f\u064a\u0646\u064a\u0629\"}},\"isActive\":true,\"isLocked\":true,\"id\":\"3a24e5e5-e1c2-234e-ab12-2ffc9c87c5fb\"},{\"shortCode\":\"NATHL\",\"name\":{\"en\":{\"name\":\"National Holiday\"},\"ar\":{\"name\":\"\u0639\u0637\u0644\u0629 \u0648\u0637\u0646\u064a\u0629\"}},\"isActive\":true,\"isLocked\":true,\"id\":\"3a24e5e5-e1c2-8d87-a3e4-ed24b470243b\"},"
+  }
+]

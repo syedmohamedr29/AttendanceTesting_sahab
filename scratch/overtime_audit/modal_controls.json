@@ -1,0 +1,236 @@
+[
+  {
+    "tag": "button",
+    "formcontrolname": null,
+    "class": "p-ripple p-element p-button p-component p-button-transparent p-button-text transparent",
+    "text": "",
+    "type": "button",
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element w-full ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": "text",
+    "placeholder": "",
+    "value": ""
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element w-full ng-untouched ng-pristine p-filled",
+    "text": "",
+    "type": "text",
+    "placeholder": "",
+    "value": "Arabic"
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element w-full ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": "text",
+    "placeholder": "",
+    "value": ""
+  },
+  {
+    "tag": "p-radiobutton",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "radio",
+    "placeholder": null,
+    "value": "all_extra_hrs"
+  },
+  {
+    "tag": "label",
+    "formcontrolname": null,
+    "class": "cursor-pointer",
+    "text": "All Extra Hrs:\nAll extra hours beyond shifts are overtime.",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "p-radiobutton",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "radio",
+    "placeholder": null,
+    "value": "before_shift_starts"
+  },
+  {
+    "tag": "label",
+    "formcontrolname": null,
+    "class": "cursor-pointer",
+    "text": "Before Shift Starts:\nOnly hours worked before the shift start count as overtime.",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "p-radiobutton",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "radio",
+    "placeholder": null,
+    "value": "after_shift_ends"
+  },
+  {
+    "tag": "label",
+    "formcontrolname": null,
+    "class": "cursor-pointer",
+    "text": "After Shift Ends:\nOnly hours after shift end count as overtime.",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "p-checkbox",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "checkbox",
+    "placeholder": null,
+    "value": "undefined"
+  },
+  {
+    "tag": "p-checkbox",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "checkbox",
+    "placeholder": null,
+    "value": "undefined"
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element p-inputnumber-input",
+    "text": "",
+    "type": null,
+    "placeholder": "1.5",
+    "value": ""
+  },
+  {
+    "tag": "p-checkbox",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "checkbox",
+    "placeholder": null,
+    "value": "undefined"
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element p-inputnumber-input",
+    "text": "",
+    "type": null,
+    "placeholder": "1.5",
+    "value": ""
+  },
+  {
+    "tag": "p-checkbox",
+    "formcontrolname": null,
+    "class": "p-element ng-untouched ng-pristine ng-valid",
+    "text": "",
+    "type": null,
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-element",
+    "text": "",
+    "type": "checkbox",
+    "placeholder": null,
+    "value": "undefined"
+  },
+  {
+    "tag": "input",
+    "formcontrolname": null,
+    "class": "p-inputtext p-component p-element p-inputnumber-input",
+    "text": "",
+    "type": null,
+    "placeholder": "1.5",
+    "value": ""
+  },
+  {
+    "tag": "button",
+    "formcontrolname": null,
+    "class": "p-ripple p-element p-button p-component p-button-secondary p-button-outlined",
+    "text": "Cancel",
+    "type": "button",
+    "placeholder": null,
+    "value": null
+  },
+  {
+    "tag": "button",
+    "formcontrolname": null,
+    "class": "p-ripple p-element p-button p-component p-button-primary",
+    "text": "Create",
+    "type": "button",
+    "placeholder": null,
+    "value": null
+  }
+]

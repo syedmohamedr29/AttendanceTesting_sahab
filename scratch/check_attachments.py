@@ -1,12 +1,24 @@
 import json
 import requests
+from confluence_client import ConfluenceClient
 
-with open('scratch/confluence_config.json', 'r', encoding='utf-8') as f:
-    cfg = json.load(f)
+client = ConfluenceClient()
+PAGE_ID = "1572143107"
 
-r = requests.get(f"{cfg['confluence_url']}/rest/api/content/{cfg['page_id']}/child/attachment?limit=100", auth=(cfg['email'], cfg['api_token']))
+r = client.session.get(f"{client.base_url}/rest/api/content/{PAGE_ID}/child/attachment?limit=100")
 data = r.json()
-print("Total attachments:", len(data.get('results', [])))
-for att in data.get('results', []):
-    if 'evidence_39' in att['title'] or 'evidence_18' in att['title'] or 'evidence_19' in att['title']:
-        print(f"Attachment: {att['title']}, ID: {att['id']}")
+titles = [att['title'] for att in data.get('results', [])]
+print(f"Total attachments on page: {len(titles)}")
+for name in [
+    "annotated_actual_shift_type_icons.png",
+    "annotated_expected_shift_type_icons.png",
+    "annotated_actual_form_field_labels.png",
+    "annotated_expected_form_field_labels.png",
+    "annotated_actual_work_schedule_day_order.png",
+    "annotated_expected_work_schedule_day_order.png",
+    "annotated_actual_section_vertical_gap.png",
+    "annotated_expected_section_vertical_gap.png",
+    "annotated_actual_summary_card_mismatch.png",
+    "annotated_expected_summary_card_figma.png"
+]:
+    print(f"{name}: {'FOUND' if name in titles else 'MISSING'}")
